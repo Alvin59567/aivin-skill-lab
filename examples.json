@@ -1,0 +1,128 @@
+{
+  "contact": {
+    "fields": [
+      "First email",
+      "Second email",
+      "First phone",
+      "Second phone"
+    ],
+    "example": [
+      "alex@example.test",
+      "lee@example.test",
+      "555-014-9832",
+      "5550149832"
+    ]
+  },
+  "variant": {
+    "fields": [
+      "First SKU",
+      "Second SKU"
+    ],
+    "example": [
+      "ALBA-01",
+      "alba-01"
+    ]
+  },
+  "settle": {
+    "fields": [
+      "A expected",
+      "A recorded",
+      "B expected",
+      "B recorded"
+    ],
+    "example": [
+      "90",
+      "88",
+      "50",
+      "52"
+    ]
+  },
+  "intent": {
+    "fields": [
+      "First page impressions",
+      "Second page impressions"
+    ],
+    "example": [
+      "700",
+      "300"
+    ]
+  },
+  "utm": {
+    "fields": [
+      "Public URL",
+      "Source",
+      "Medium",
+      "Campaign"
+    ],
+    "example": [
+      "https://example.test/bag?coupon=5#blue",
+      "Mail",
+      "Email",
+      "Launch Week"
+    ]
+  },
+  "caption": {
+    "fields": [
+      "Subtitle text",
+      "On screen in seconds"
+    ],
+    "example": [
+      "This line goes by too quickly.",
+      "0.5"
+    ]
+  },
+  "locale": {
+    "fields": [
+      "Original",
+      "Translation"
+    ],
+    "example": [
+      "{count} of {count} for {name}",
+      "{count} para {user}"
+    ]
+  },
+  "actions": {
+    "fields": [
+      "Previously open IDs",
+      "IDs in current tracker"
+    ],
+    "example": [
+      "T1, T2, T3",
+      "T1, T3, T4"
+    ]
+  },
+  "stock": {
+    "fields": [
+      "Shortfall in units",
+      "Minimum order",
+      "Units per case"
+    ],
+    "example": [
+      "22",
+      "25",
+      "12"
+    ]
+  },
+  "join": {
+    "fields": [
+      "Left keys, comma-separated",
+      "Right keys, comma-separated"
+    ],
+    "example": [
+      "A, A, B, C",
+      "A, A, D"
+    ]
+  },
+  "qa": {
+    "fields": [
+      "Baseline cost in USD",
+      "Candidate cost in USD",
+      "Allowed increase (%)"
+    ],
+    "example": [
+      "0.0055",
+      "0.011",
+      "20"
+    ]
+  }
+}
