@@ -1,8 +1,16 @@
 # AIVIN Skill Lab
 
+## Did your agent send the same email twice?
+
+A timeout followed by a retry can leave two tool calls and just one message. Compare three sets of provider records, including a case where the first outcome is still unknown. The free checker runs locally with Node.js 18+ and includes 12 tests.
+
+**[Try the interactive example](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/retry?utm_source=github&utm_medium=readme&utm_campaign=retry_receipts)** · [Source and test cases](./aivin-retry-receipts/) · [Download the free skill](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/AIVIN-Retry-Receipts.zip)
+
+## Original 11 checks
+
 11 small checks for messy exports and release reviews. Each one runs on a few values. The examples work offline with Node.js 18+ and have no dependencies.
 
-**[Try all 11 in your browser](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/#tools)** · [Download the offline browser kit](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/AIVIN-Lite.zip)
+**[Try all 11 in your browser](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/#tools)** · [Download the offline browser kit](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/AIVIN-Lite-v2.zip)
 
 ## A payout can balance and still be wrong
 
@@ -51,4 +59,4 @@ The code runs locally. Use fictional data. Command-line values may be visible in
 
 ## About this project
 
-We build the free checks and sell the full Python skills on [Agensi](https://www.agensi.io/creators/alvin). The videos run those paid packages against synthetic inputs. This repository contains only the free Lite checks. The [open-source Agent QA project](https://github.com/Alvin59567/aivin-agent-qa) remains available separately.
+We build the free checks and sell the full Python skills on [Agensi](https://www.agensi.io/creators/alvin). The videos run those paid packages against synthetic inputs. The code here includes the free Lite checks and the standalone retry checker. The [open-source Agent QA project](https://github.com/Alvin59567/aivin-agent-qa) remains available separately.
