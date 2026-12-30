@@ -1,0 +1,4 @@
+[
+  {"operation":"welcome-42","attempt":"first","message":"M-801"},
+  {"operation":"welcome-42","attempt":"retry","message":"M-802"}
+]
