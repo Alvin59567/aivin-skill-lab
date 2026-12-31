@@ -43,10 +43,10 @@ Download the repository and run `node demo.js` to list field order, or use an ex
 | --- | --- | --- |
 | `node demo.js contact` | Compare two contacts | [Contact merge review](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/contact.html) |
 | `node demo.js variant` | Check a pair of SKUs | [Product variant check](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/variant.html) |
-| `node demo.js settle` | Reconcile two orders in USD | [Order reconciliation](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/settle.html) |
+| `node demo.js settle` | Reconcile two orders in USD | [Order reconciliation](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/settle.html) · [Get Order Net for CSV reconciliation ($9.99)](https://www.agensi.io/skills/aivin-order-net-find-refund-errors-that-cancel-out?utm_source=github&utm_medium=referral&utm_campaign=skill_lab&utm_content=order_net) |
 | `node demo.js intent` | Compare two pages for one query | [Search page split](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/intent.html) |
 | `node demo.js utm` | Build a single campaign URL | [UTM link builder](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/utm.html) |
-| `node demo.js caption` | Estimate reading time for one cue | [Subtitle timing](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/caption.html) |
+| `node demo.js caption` | Estimate reading time for one cue | [Subtitle timing](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/caption.html) · [Get Subtitle Timing for SRT files ($5.99)](https://www.agensi.io/skills/aivin-subtitle-timing-and-reading-queue?utm_source=github&utm_medium=referral&utm_campaign=skill_lab&utm_content=subtitle_timing) |
 | `node demo.js locale` | Compare simple named placeholders | [Translation variables](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/locale.html) |
 | `node demo.js actions` | Find missing open task IDs | [Weekly action tracker](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/actions.html) |
 | `node demo.js stock` | Round one shortage to full cases | [Reorder planner](https://aivin-skill-lab.curvedhydrangea8.chatgpt.site/stock.html) |
